@@ -1,6 +1,6 @@
 # AdPlug: Google Search Console for Grok Bot, Cursor and Gemini CLI
 
-AdPlug is a hosted MCP server that safely connects Google Search Console to Grok Bot and Cursor.
+AdPlug is a hosted MCP server that safely connects Google Search Console to Grok Bot, Cursor and Gemini CLI.
 
 Your agent can check rankings and clicks, find the pages losing traffic, explain why a page isn't indexed and, on a paid plan, submit the sitemaps you approve.
 
@@ -59,7 +59,7 @@ Gemini CLI uses two files from this repo: `gemini-extension.json`, which has the
 
 ## What you need
 
-- An AdPlug account. The free plan connects one platform, comes with a monthly request limit and is view only: your agent can read your Search Console data and preview changes, but not apply them. A paid plan lets the agent make changes and connect more Google accounts (3 on Pro, 5 on Max and Agency): see [adplug.app/pricing](https://adplug.app/pricing).
+- An AdPlug account. The free plan connects one platform and is view only: your agent can read your Search Console data and preview changes, but not apply them. A paid plan lets the agent make changes and connect more Google accounts (3 on Pro, 15 on Max and Agency): see [adplug.app/pricing](https://adplug.app/pricing).
 - Search Console connected once in AdPlug, at [adplug.app/dashboard/connections](https://adplug.app/dashboard/connections), with your Google sign-in.
 
 There's no API key or client ID to set up. Sign-in is OAuth 2.1 with dynamic client registration and PKCE.
@@ -110,7 +110,7 @@ This repo holds the plugin manifest (`.cursor-plugin/plugin.json`), the server a
 - Website: [adplug.app/integrations/google-search-console](https://adplug.app/integrations/google-search-console)
 - Setup guide: [adplug.app/guides/google-search-console](https://adplug.app/guides/google-search-console)
 - Plans: [adplug.app/pricing](https://adplug.app/pricing)
-- AdPlug's ad platforms (Google Ads, Meta Ads, LinkedIn Ads and Microsoft Ads) have their own plugin: [adplug-app/adplug-cursor-plugin](https://github.com/adplug-app/adplug-cursor-plugin)
+- AdPlug's ad platforms (Google Ads, Meta Ads, LinkedIn Ads, Microsoft Ads and Reddit Ads) have their own plugin: [adplug-app/adplug-cursor-plugin](https://github.com/adplug-app/adplug-cursor-plugin)
 
 ## Licence
 
