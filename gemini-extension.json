@@ -1,0 +1,12 @@
+{
+  "name": "google-search-console-by-adplug",
+  "version": "1.0.0",
+  "description": "See which pages lost organic clicks and the likely cause, check why a page isn't indexed and track AI Overviews. Manage your sitemaps and optimise your pages with Google Search Console data.",
+  "mcpServers": {
+    "adplug-gsc": {
+      "type": "http",
+      "url": "https://api.adplug.app/mcp/google-search-console"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

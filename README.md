@@ -1,4 +1,4 @@
-# AdPlug: Google Search Console for Grok Bot and Cursor
+# AdPlug: Google Search Console for Grok Bot, Cursor and Gemini CLI
 
 AdPlug is a hosted MCP server that safely connects Google Search Console to Grok Bot and Cursor.
 
@@ -36,6 +36,26 @@ To set it up by hand, add `https://api.adplug.app/mcp/google-search-console` as 
 ```
 
 The first time you connect, a browser tab opens on AdPlug's sign-in. Sign in, or create a free account, and click **Approve**.
+
+## Install in Gemini CLI
+
+Run this in your terminal, not inside a Gemini CLI session:
+
+```bash
+gemini extensions install https://github.com/adplug-app/adplug-search-console-plugin
+```
+
+Then start Gemini CLI (restart it if it was already open) and run:
+
+```
+/mcp auth adplug-gsc
+```
+
+Gemini CLI asks before it opens the sign-in page. The address it shows ends in `supabase.co`, which is AdPlug's sign-in provider. Choose **Yes** and a browser tab opens on AdPlug's sign-in. Sign in, or create a free account, and click **Approve**.
+
+You need an AdPlug account (a free one is enough to start) and Google Search Console connected at [adplug.app/dashboard/connections](https://adplug.app/dashboard/connections?utm_source=gemini-cli&utm_medium=referral&utm_campaign=gemini-extension&utm_content=google-search-console).
+
+Gemini CLI uses two files from this repo: `gemini-extension.json`, which has the server address, and `GEMINI.md`, which tells Gemini to find the right account first, then show you a change and wait for your yes before making it.
 
 ## What you need
 
